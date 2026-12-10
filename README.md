@@ -31,6 +31,21 @@ Disconnect power before changing the DIP switches. Use the printed **ON** mark a
 
 The browser tester checks serial communication and reads ISO 14443-A card UIDs. To write tag data, use software that supports both the PN532 interface and the specific tag type.
 
+## Community Projects
+
+Explore independently maintained projects from the PN532 community. These are community contributions, not official software from NULLLAB.
+
+### Field532
+
+[Field532](https://ajrisi.github.io/field532) by [Adam Risi](https://github.com/ajrisi) is a browser-based NFC workbench for the NXP PN532, with tag inspection, NDEF reading and writing, and low-level PN532 commands. It connects over USB Web Serial in desktop Chrome or Edge. Set the module to **HSU** (both switches **OFF**) before connecting.
+
+- **Web app:** [Open Field532](https://ajrisi.github.io/field532)
+- **Source code:** [ajrisi/field532](https://github.com/ajrisi/field532)
+- **Author:** [Adam Risi](https://github.com/ajrisi)
+- **Email:** [ajrisi@gmail.com](mailto:ajrisi@gmail.com)
+
+See the project's documentation for setup, supported tags, and feature details. Thanks to Adam for sharing Field532 with the community!
+
 ## Arduino Uno over I²C
 
 With both boards disconnected from power, set **SW1 ON** and **SW2 OFF**. Use the PH2.0 connector on the module and follow the PCB labels when attaching the four Dupont leads.
